@@ -24,13 +24,6 @@
 
 ---
 
-## ⚡ Player Stats
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=bernzinc&show_icons=true&theme=tokyonight" />
-</p>
-
----
-
 ## 🎯 Current Mission
 - 🔥 Build Real-World Projects
 - 🧠 Improve Backend Skills
